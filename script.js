@@ -1676,13 +1676,6 @@ if (!sizeOptions.includes(activeSize)) {
   </div>
 ` : ""}
 
-
-${recipe.image ? `
-  <div class="recipe-image-container">
-    <img src="${recipe.image}" alt="${recipe.name}" class="recipe-detail-photo">
-  </div>
-` : ""}
-
 <div class="recipe-stats">
   <span class="stat">
     ⏱ <strong>${recipe.prepTime || "—"}</strong>
