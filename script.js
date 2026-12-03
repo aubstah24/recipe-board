@@ -11,7 +11,7 @@ const recipes = [
   {
       id: "pumpkin-latte", name: "Pumpkin Crunch Latte", category: "Monthly Specials", icon: "☕",
       description: "Espresso latte with pumpkin crunch puree topped with toffee bits", temperatures: ["Iced"],
-      prepTime: "3 min", method: "Layered / iced",
+      image: "images/pumpkin.png", prepTime: "3 min", method: "Layered / iced",
       sizes: {
         "12oz": [{ name: "Pumpkin Crunch", amount: "1 floz" }, { name: "Milk", amount: "120mL" }, {name: "Pumpkin Spice", amount: "1 pass" }, { name: "Espresso", amount: "2 shots" }, { name: "Sweet Cloud", amount: "Cover ice" }, { name: "Ice", amount: "Fill space" }, { name: "Toffee Bits", amount: "1 scoop" }],
         "16oz": [{ name: "Pumpkin Crunch", amount: "1.5 floz" }, { name: "Milk", amount: "150mL" }, {name: "Pumpkin Spice", amount: "1 pass" }, { name: "Espresso", amount: "2 shots" }, { name: "Sweet Cloud", amount: "Cover ice" },{ name: "Ice", amount: "Fill space" }, { name: "Toffee Bits", amount: "1 scoop" }],
@@ -24,7 +24,7 @@ const recipes = [
   {
     id: "matcha-pumpkin-latte", name: "Matcha-Pumpkin Crunch Latte", category: "Monthly Specials", icon: "抹",
     description: "Matcha latte topped with a pumpkin crunch puree.", temperatures: ["Iced"],
-    prepTime: "2 min", method: "Layered / iced",
+    image: "images/matcha-pumpkin.png", prepTime: "2 min", method: "Layered / iced",
     sizes: {
       "12oz": [{name: "Pumpkin Crunch", amount: "1 floz"}, { name: "Batch Matcha", amount: "50mL" }, { name: "Milk", amount: "120mL" }, { name: "Ice", amount: "Fill with 1 inch space" }, {name: "Pumpkin Spice", amount: "1 pass" },{ name: "Toffee Bits", amount: "1 scoop" }],
       "16oz": [{name: "Pumpkin Crunch", amount: "1.5 floz"},{ name: "Batch Matcha", amount: "70mL" }, { name: "Milk", amount: "150mL" }, { name: "Ice", amount: "Fill with 1 inch space" }, {name: "Pumpkin Spice", amount: "1 pass" },{ name: "Toffee Bits", amount: "1 scoop" }],
@@ -38,7 +38,7 @@ const recipes = [
   {
     id: "chantilly-latte", name: "Chantilly Latte", category: "Monthly Specials", icon: "☕",
     description: "Toasted marshmallow espresso latte topped with a chantilly custard", temperatures: ["Iced"],
-    prepTime: "2-3 min", method: "Layered / iced",
+    image: "images/chantilly-latte.png", prepTime: "2-3 min", method: "Layered / iced",
     sizes: {
       "12oz": [{name: "Toasted Marshmallow", amount: "1 pump"}, { name: "Espresso", amount: "2 shots" }, { name: "Milk", amount: "120mL" }, { name: "Chantilly Custard", amount: "2.5 floz" }, { name: "Ice", amount: "Fill with 1 inch space" }],
       "16oz": [{name: "Toasted Marshmallow", amount: "2 pumps"}, { name: "Espresso", amount: "2 shots" }, { name: "Milk", amount: "150mL" }, { name: "Chantilly Custard", amount: "3 floz" }, { name: "Ice", amount: "Fill with 1 inch space" }],
@@ -51,7 +51,7 @@ const recipes = [
   {
     id: "matcha-chantilly-latte", name: "Matcha Chantilly Latte", category: "Monthly Specials", icon: "抹",
     description: "Matcha latte topped with a chantilly custard", temperatures: ["Iced"],
-    prepTime: "2-3 min", method: "Layered / iced",
+    image: "images/matcha-chantilly-latte.png", prepTime: "2-3 min", method: "Layered / iced",
     sizes: {
       "12oz": [{name: "Simple Syrup", amount: "1 pump"}, { name: "Batcha Matcha", amount: "50mL" }, { name: "Milk", amount: "120mL" }, { name: "Chantilly Custard", amount: "2.5 floz" }, { name: "Ice", amount: "Fill with 1 inch space" }],
       "16oz": [{name: "Simple Syrup", amount: "2 pumps"}, { name: "Batcha Matcha", amount: "70mL" }, { name: "Milk", amount: "150mL" }, { name: "Chantilly Custard", amount: "3 floz" }, { name: "Ice", amount: "Fill with 1 inch space" }],
@@ -64,7 +64,7 @@ const recipes = [
   {
     id: "peppermint-white-mocha-latte", name: "Peppermint White Mocha Latte", category: "Espresso Lattes", icon: "🍫",
     description: "Espresso and white chocolate and peppermint.", temperatures: ["Hot", "Iced"],
-    prepTime: "2–3 min", method: "Espresso / hot or iced",
+    image: "images/peppermint.png", prepTime: "2–3 min", method: "Espresso / hot or iced",
    sizes: {
       "12oz": {
         Hot: [
@@ -121,7 +121,7 @@ const recipes = [
   {
     id: "classic-matcha", name: "Matcha Latte", category: "Matcha", icon: "抹",
     description: "A smooth matcha latte with your choice of milk.", temperatures: ["Hot", "Iced"],
-    prepTime: "2–3 min", method: "Layered / Hot or Iced",
+    image: "images/matcha.png", prepTime: "2–3 min", method: "Layered / Hot or Iced",
     sizes: {
       "12oz": {
         Hot: [
@@ -159,7 +159,7 @@ const recipes = [
   {
     id: "classic-hojicha", name: "Hojicha Latte", category: "Matcha", icon: "抹",
     description: "A smooth hojicha latte with your choice of milk.", temperatures: ["Hot", "Iced"],
-    prepTime: "2–3 min", method: "Layered / Hot or Iced",
+    image: "images/hojicha.png", prepTime: "2–3 min", method: "Layered / Hot or Iced",
     sizes: {
       "12oz": {
         Hot: [
@@ -197,7 +197,7 @@ const recipes = [
     {
     id: "dirty-matcha", name: "Dirty Matcha Latte", category: "Matcha", icon: "抹",
     description: "A smooth matcha latte with your choice of milk.", temperatures: ["Hot", "Iced"],
-    prepTime: "3-4 min", method: "Layered / Hot or Iced",
+    image: "images/dirty-matcha.png", prepTime: "3-4 min", method: "Layered / Hot or Iced",
     sizes: {
       "12oz": {
         Hot: [
@@ -233,7 +233,7 @@ const recipes = [
   {
     id: "strawberry-matcha", name: "Strawberry Matcha Latte", category: "Matcha", icon: "🍓",
     description: "Layered strawberry and matcha with creamy milk.",
-    prepTime: "3 min", method: "Layered / iced",
+    image: "images/strawberry-matcha.png", prepTime: "3 min", method: "Layered / iced",
     sizes: {
       "12oz": [{ name: "Strawberry puree", amount: "20mL" }, { name: "Milk", amount: "120mL" }, { name: "Matcha mixture", amount: "50mL" }, { name: "Ice", amount: "Full cup" }],
       "16oz": [{ name: "Strawberry puree", amount: "25mL" }, { name: "Milk", amount: "170mL" }, { name: "Matcha mixture", amount: "70mL" }, { name: "Ice", amount: "As needed" }],
@@ -248,7 +248,7 @@ const recipes = [
   {
     id: "ube-matcha", name: "Ube Matcha Latte", category: "Matcha", icon: "抹",
     description: "A smooth matcha latte with ube milk.", temperatures: ["Hot", "Iced"],
-    prepTime: "2–3 min", method: "Layered / Hot or Iced",
+    image: "images/ube-matcha.png", prepTime: "2–3 min", method: "Layered / Hot or Iced",
     sizes: {
       "12oz": {
         Hot: [
@@ -288,7 +288,7 @@ const recipes = [
   {
     id: "sago-matcha", name: "Sago Matcha Latte", category: "Matcha", icon: "🍵",
     description: "Layered matcha latte with sago pearls and a cloud of your flavor choice.", temperatures: ["Iced"],
-    prepTime: "3 min", method: "Layered / iced",
+    image: "images/sago-matcha.png", prepTime: "3 min", method: "Layered / iced",
     sizes: {
       "12oz": [],
       "16oz": [{ name: "Sago pearls", amount: "1 flat scoop" }, {name: "Sago Choice", amount: "1 pump syrup" }, { name: "Ice", amount: "As needed" }, { name: "Milk", amount: "100mL" }, { name: "Batch Matcha", amount: "50mL" }, {name: "Cloud Topping", amount: "2-3oz"}],
@@ -303,7 +303,7 @@ const recipes = [
    {
     id: "matcha-nana", name: "Da Matcha-Nana Latte", category: "Matcha", icon: "🍌",
     description: "Matcha latte topped with a banana brown sugar pudding cloud.", temperatures: ["Iced"],
-    prepTime: "1-2 min", method: "Layered / iced",
+    image: "images/matcha-nana.png", prepTime: "1-2 min", method: "Layered / iced",
     sizes: {
       "12oz": [{name: "Honey Syrup", amount: "1 pump"}, { name: "Batch Matcha", amount: "50mL" }, { name: "Milk", amount: "120mL" }, { name: "Nana Custard", amount: "2.5 floz" }, { name: "Ice", amount: "Fill with 1 inch space" }],
       "16oz": [{name: "Honey Syrup", amount: "2 pumps"},{ name: "Batch Matcha", amount: "70mL" }, { name: "Milk", amount: "170mL" }, { name: "Nana Custard", amount: "3 floz" }, { name: "Ice", amount: "Fill with 1 inch space" }],
@@ -316,7 +316,7 @@ const recipes = [
    // MATCHA EINSPANNER
   {    id: "matcha-einspanner", name: "Matcha Einspänner", category: "Matcha", icon: "抹",
     description: "matcha latte with einspanner topping", temperatures: ["Hot", "Iced"],
-    prepTime: "2–3 min", method: "Espresso / hot or iced",
+    image: "images/matcha-eins.png", prepTime: "2–3 min", method: "Espresso / hot or iced",
    sizes: {
       "12oz": {
         Hot: [
@@ -352,7 +352,7 @@ const recipes = [
   {
     id: "hojicha-einspanner", name: "Hojicha Einspänner", category: "Matcha", icon: "抹",
     description: "A smooth hojicha latte with your choice of milk.", temperatures: ["Hot", "Iced"],
-    prepTime: "2–3 min", method: "Layered / Hot or Iced",
+    image: "images/jpg", prepTime: "2–3 min", method: "Layered / Hot or Iced",
     sizes: {
       "12oz": {
         Hot: [
@@ -394,7 +394,7 @@ const recipes = [
   {
     id: "latte", name: "Latte", category: "Espresso Lattes", icon: "☕",
     description: "Espresso, add a sweetener, and silky milk.", temperatures: ["Hot", "Iced"],
-    prepTime: "1-2 min", method: "Espresso / hot or iced",
+    image: "images/latte.png", prepTime: "1-2 min", method: "Espresso / hot or iced",
     sizes: {
       "12oz": {
         Hot: [
@@ -439,7 +439,7 @@ const recipes = [
   {
     id: "mocha-latte", name: "Mocha Latte", category: "Espresso Lattes", icon: "🍫",
     description: "Espresso and chocolate balanced with milk.", temperatures: ["Hot", "Iced"],
-    prepTime: "2–3 min", method: "Espresso / hot or iced",
+    image: "images/mocha-latte.png", prepTime: "2–3 min", method: "Espresso / hot or iced",
    sizes: {
       "12oz": {
         Hot: [
@@ -483,7 +483,7 @@ const recipes = [
   {
     id: "white-mocha-latte", name: "White Mocha Latte", category: "Espresso Lattes", icon: "🍫",
     description: "Espresso and white chocolate balanced with milk.", temperatures: ["Hot", "Iced"],
-    prepTime: "2–3 min", method: "Espresso / hot or iced",
+    image: "images/white-mocha-latte.png", prepTime: "2–3 min", method: "Espresso / hot or iced",
    sizes: {
       "12oz": {
         Hot: [
@@ -529,7 +529,7 @@ const recipes = [
    {
     id: "hawaiian-latte", name: "Hawaiian Latte", category: "Espresso Lattes", icon: "☕",
     description: "Espresso latte with coconut and mac nut syrup.", temperatures: ["Hot", "Iced"],
-    prepTime: "2–3 min", method: "Espresso / hot or iced",
+    image: "images/latte.png", prepTime: "2–3 min", method: "Espresso / hot or iced",
    sizes: {
       "12oz": {
         Hot: [
@@ -578,7 +578,7 @@ const recipes = [
    {
     id: "vanilla-malt-latte", name: "Vanilla Malt Latte", category: "Espresso Lattes", icon: "☕",
     description: "Espresso latte with vanilla and malt.", temperatures: ["Hot", "Iced"],
-    prepTime: "2–3 min", method: "Espresso / hot or iced",
+    image: "images/latte.png", prepTime: "2–3 min", method: "Espresso / hot or iced",
    sizes: {
       "12oz": {
         Hot: [
@@ -626,7 +626,7 @@ const recipes = [
   {
     id: "thai-latte", name: "Thai Latte", category: "Espresso Lattes", icon: "☕",
     description: "Espresso and condensed milk balanced with evaporated milk.", temperatures: ["Hot", "Iced"],
-    prepTime: "2–3 min", method: "Espresso / hot or iced",
+    image: "images/latte.png", prepTime: "2–3 min", method: "Espresso / hot or iced",
    sizes: {
       "12oz": {
         Hot: [
@@ -670,7 +670,7 @@ const recipes = [
   {
     id: "banana-latte", name: "Banana Milk Latte", category: "Espresso Lattes", icon: "☕",
     description: "Espresso and banana with milk.", temperatures: ["Hot", "Iced"],
-    prepTime: "2–3 min", method: "Espresso / hot or iced",
+    image: "images/banana-milk.png", prepTime: "2–3 min", method: "Espresso / hot or iced",
    sizes: {
       "12oz": {
         Hot: [
@@ -717,7 +717,7 @@ const recipes = [
   {
     id: "ube-latte", name: "Ube Latte", category: "Espresso Lattes", icon: "☕",
     description: "Espresso and ube with milk.", temperatures: ["Hot", "Iced"],
-    prepTime: "2–3 min", method: "Espresso / hot or iced",
+    image: "images/ube-latte.png", prepTime: "2–3 min", method: "Espresso / hot or iced",
    sizes: {
       "12oz": {
         Hot: [
@@ -763,7 +763,7 @@ const recipes = [
   {
     id: "brw-sug-cinn-latte", name: "Brown Sugar Cinnamon Latte", category: "Espresso Lattes", icon: "☕",
     description: "Espresso, brown sugar, cinnamon latte", temperatures: ["Hot", "Iced"],
-    prepTime: "1-2 min", method: "Espresso / hot or iced",
+    image: "images/latte.png", prepTime: "1-2 min", method: "Espresso / hot or iced",
     sizes: {
       "12oz": {
         Hot: [
@@ -810,7 +810,7 @@ const recipes = [
   {
     id: "blk-honey-coldbrew-latte", name: "Black Honey Cold Brew Latte", category: "Espresso Lattes", icon: "☕",
     description: "Cold brew and condensed milk sweetened with kuromitsu.", temperatures: ["Iced"],
-    prepTime: "1-2 min", method: "Espresso / Iced",
+    image: "images/jpg", prepTime: "1-2 min", method: "Espresso / Iced",
    sizes: {
       "12oz": [
           { name: "Honey Syrup", amount: "1 pump" }, {name: "Black Sugar Syrup", amount: "15mL" }, { name: "Condensed Mixture (Mix)", amount: "15mL" }, { name: "Cold Brew", amount: "170mL" }, { name: "Milk", amount: "40mL"},  {name: "Ice", amount: "Fill with ice"}
@@ -831,7 +831,7 @@ const recipes = [
   {
     id: "hapa-latte", name: "Hapa Latte", category: "Custard Lattes", icon: "🍫",
     description: "White mocha latte topped with chocolate custard.", temperatures: ["Iced"],
-    prepTime: "1-2 min", method: "Layered / iced",
+    image: "images/hapa.png", prepTime: "1-2 min", method: "Layered / iced",
     sizes: {
       "12oz": [{name: "Hollander White Chocolate", amount: "1 pump"}, { name: "Espresso", amount: "2 shots" }, { name: "Milk", amount: "120mL" }, { name: "Chocolate Custard Topping", amount: "see paper instructions on Top Fridge" }, { name: "Ice", amount: "Fill with 1 inch space" }],
       "16oz": [{name: "Hollander White Chocolate", amount: "1 pump"}, { name: "Espresso", amount: "2 shots" }, { name: "Milk", amount: "150mL" }, { name: "Chocolate Custard Topping", amount: "see paper instructions on Top Fridge" }, { name: "Ice", amount: "Fill with 1 inch space" }],
@@ -847,7 +847,7 @@ const recipes = [
   {
     id: "kinako-latte", name: "Kinako Latte", category: "Custard Lattes", icon: "�",
     description: "A latte topped with a kinako custard.", temperatures: ["Iced"],
-    prepTime: "1-2 min", method: "Layered / iced",
+    image: "images/kinako.png", prepTime: "1-2 min", method: "Layered / iced",
     sizes: {
       "12oz": [{name: "Black Sugar Syrup", amount: "15mL"}, { name: "Espresso", amount: "2 shots" }, { name: "Milk", amount: "120mL" }, { name: "Ice", amount: "Fill with 1 inch space" }, { name: "Kinako Custard Topping", amount: "see paper instructions on Top Fridge" } ],
       "16oz": [{name: "Black Sugar Syrup", amount: "20mL"},{ name: "Espresso", amount: "2 shots" }, { name: "Milk", amount: "150mL" }, { name: "Ice", amount: "Fill with 1 inch space" }, { name: "Kinako Custard Topping", amount: "see paper instructions on Top Fridge" } ],
@@ -861,7 +861,7 @@ const recipes = [
   {
     id: "big-island-vog", name: "Da Big Island Vog Latte", category: "Custard Lattes", icon: "🌋",
     description: "A London Fog latte topped with a matcha custard.", temperatures: ["Iced"],
-    prepTime: "1-2 min", method: "Layered / iced",
+    image: "images/big.png", prepTime: "1-2 min", method: "Layered / iced",
     sizes: {
       "12oz": [{ name: "Earl Grey", amount: "30mL" }, { name: "Milk", amount: "120mL" }, { name: "Matcha Custard", amount: "see paper instructions on Top Fridge" }, { name: "Ice", amount: "Fill with 1/2 inch space" }],
       "16oz": [{ name: "Earl Grey", amount: "40mL" }, { name: "Milk", amount: "150mL" }, { name: "Matcha Custard", amount: "see paper instructions on Top Fridge" }, { name: "Ice", amount: "Fill with 1 inch space" }],
@@ -874,7 +874,7 @@ const recipes = [
   {
     id: "matcha-nana-custard", name: "Da Matcha-Nana Latte", category: "Custard Lattes", icon: "🍌",
     description: "Matcha latte topped with a banana brown sugar custard.", temperatures: ["Iced"],
-    prepTime: "1-2 min", method: "Layered / iced",
+    image: "images/matcha-nana.png", prepTime: "1-2 min", method: "Layered / iced",
     sizes: {
       "12oz": [{name: "Honey Syrup", amount: "1 pump"}, { name: "Batch Matcha", amount: "50mL" }, { name: "Milk", amount: "120mL" }, { name: "Nana Custard", amount: "2.5 floz" }, { name: "Ice", amount: "Fill with 1 inch space" }],
       "16oz": [{name: "Honey Syrup", amount: "2 pumps"},{ name: "Batch Matcha", amount: "70mL" }, { name: "Milk", amount: "150mL" }, { name: "Nana Custard", amount: "3 floz" }, { name: "Ice", amount: "Fill with 1 inch space" }],
@@ -888,7 +888,7 @@ const recipes = [
   {
     id: "da-nana", name: "Da Nana Latte", category: "Custard Lattes", icon: "🍌",
     description: "Espresso latte topped with a banana brown sugar custard", temperatures: ["Iced"],
-    prepTime: "2-3 min", method: "Layered / iced",
+    image: "images/da-nana.png", prepTime: "2-3 min", method: "Layered / iced",
     sizes: {
       "12oz": [{ name: "Espresso", amount: "2 shots" }, { name: "Milk", amount: "120mL" }, { name: "Nana Custard", amount: "2.5 floz" }, { name: "Ice", amount: "Fill with 1 inch space" }],
       "16oz": [{ name: "Espresso", amount: "2 shots" }, { name: "Milk", amount: "150mL" }, { name: "Nana Custard", amount: "3 floz" }, { name: "Ice", amount: "Fill with 1 inch space" }],
@@ -902,7 +902,7 @@ const recipes = [
   {
     id: "salted-caramel", name: "Salted Caramel Latte", category: "Custard Lattes", icon: "🍌",
     description: "Espresso latte topped with a salted caramel custard", temperatures: ["Iced"],
-    prepTime: "2-3 min", method: "Layered / iced",
+    image: "images/salted.png", prepTime: "2-3 min", method: "Layered / iced",
     sizes: {
       "12oz": [{ name: "Espresso", amount: "2 shots" }, { name: "Milk", amount: "120mL" }, { name: "Caramel Custard Topping", amount: "see paper instructions on Top Fridge" }, { name: "Ice", amount: "Fill with 1 inch space" }],
       "16oz": [{ name: "Espresso", amount: "2 shots" }, { name: "Milk", amount: "150mL" }, { name: "Caramel Custard Topping", amount: "see paper instructions on Top Fridge" }, { name: "Ice", amount: "Fill with 1 inch space" }],
@@ -916,7 +916,7 @@ const recipes = [
   {
     id: "salted-maple", name: "Salted Maple Latte", category: "Custard Lattes", icon: "☕",
     description: "Espresso latte topped with a salted maple custard", temperatures: ["Iced"],
-    prepTime: "2-3 min", method: "Layered / iced",
+    image: "images/salted.png", prepTime: "2-3 min", method: "Layered / iced",
     sizes: {
       "12oz": [{ name: "Espresso", amount: "2 shots" }, { name: "Milk", amount: "120mL" }, { name: "Maple Custard Topping", amount: "see paper instructions on Top Fridge" }, { name: "Ice", amount: "Fill with 1 inch space" }],
       "16oz": [{ name: "Espresso", amount: "2 shots" }, { name: "Milk", amount: "150mL" }, { name: "Maple Custard Topping", amount: "see paper instructions on Top Fridge" }, { name: "Ice", amount: "Fill with 1 inch space" }],
@@ -932,7 +932,7 @@ const recipes = [
   {
     id: "blk-honey-coldbrew-latte", name: "Black Honey Cold Brew Latte", category: "Regular Coffee", icon: "☕",
     description: "Cold brew and condensed milk sweetened with kuromitsu.", temperatures: ["Iced"],
-    prepTime: "1-2 min", method: "Espresso / Iced",
+    image: "images/jpg", prepTime: "1-2 min", method: "Espresso / Iced",
    sizes: {
       "12oz": [
           { name: "Honey Syrup", amount: "1 pump" }, {name: "Black Sugar Syrup", amount: "15mL" }, { name: "Condensed Mixture (Mix)", amount: "15mL" }, { name: "Cold Brew", amount: "150mL" }, { name: "Milk", amount: "40mL"},  {name: "Ice", amount: "Fill with ice"}
@@ -951,7 +951,7 @@ const recipes = [
   {
     id: "brew-coffee", name: "Brewed Coffee", category: "Regular Coffee", icon: "☕",
     description: "A simple cup of freshly brewed coffee.", temperatures: ["Hot"],
-    prepTime: "1-2 min", method: "Brewed",
+    image: "images/jpg", prepTime: "1-2 min", method: "Brewed",
     sizes: {},
    steps: ["Firehouse Coffee Beans", "2 pulses in the coffee grinder", "Ensure setting is on half batch button", "Press Brew A and wait until time is completed finished", "Dispense in a cup."],
   },
@@ -961,7 +961,7 @@ const recipes = [
   {
     id: "cold-brew", name: "Cold Brew", category: "Regular Coffee", icon: "☕",
     description: "A simple cup of cold brew coffee.", temperatures: ["Iced"],
-    prepTime: "1-2 min", method: "Steeped",
+    image: "images/jpg", prepTime: "1-2 min", method: "Steeped",
     sizes: {},
    steps: ["Fill cup with cold brew up to the top of logo", "Fill with ice and serve."],
   },
@@ -971,7 +971,7 @@ const recipes = [
   {
     id: "iced-coffee", name: "Iced Coffee", category: "Regular Coffee", icon: "☕",
     description: "A simple cup of iced brewed coffee.", temperatures: ["Iced"],
-    prepTime: "1-2 min", method: "Brewed",
+    image: "images/jpg", prepTime: "1-2 min", method: "Brewed",
     sizes: {},
    steps: ["Fill a clean milk pitcher with hot brewed coffee", "Fill half of a shallow bowl with ice and water then place the milk pitcher in it", "Ensure the coffee reached closer to lukewarm temperature", "Pour the coffee into a cup filled with ice and serve."],
   },
@@ -980,7 +980,7 @@ const recipes = [
   {
     id: "americano", name: "Americano", category: "Regular Coffee", icon: "☕",
     description: "A simple cup of freshly brewed coffee.", temperatures: ["Hot", "Iced"],
-    prepTime: "1-2 min", method: "Espresso / hot or iced",
+    image: "images/jpg", prepTime: "1-2 min", method: "Espresso / hot or iced",
     sizes: { 
       
       "12oz": {
@@ -1011,7 +1011,7 @@ const recipes = [
 {
     id: "hot-tea", name: "Hot Tea", category: "Teas/Lemonade", icon: "🍵",
     description: "A simple cup of hot tea.", temperatures: ["Hot"],
-    prepTime: "1-2 min", method: "Steeped",
+    image: "images/jpg", prepTime: "1-2 min", method: "Steeped",
     sizes: {
       "12oz": {
         Hot: [
@@ -1046,7 +1046,7 @@ const recipes = [
   {
     id: "iced-tea", name: "Iced Tea", category: "Teas/Lemonade", icon: "🍋" ,
     description: "A simple cup of iced tea.", temperatures: ["Iced"],
-    prepTime: "1-2 min", method: "Built / iced",
+    image: "images/jpg", prepTime: "1-2 min", method: "Built / iced",
     sizes: {
       "12oz": [{name: "Syrup Flavor", amount: "2 pumps"}, { name: "Black/Green Tea", amount: "Fill to the top of logo" }, {name: "Ice", amount: "Fill with ice"}],
       "16oz": [{name: "Syrup Flavor", amount: "3 pumps"}, { name: "Black/Green Tea", amount: "Fill to the top of logo" }, {name: "Ice", amount: "Fill with ice"}],
@@ -1060,7 +1060,7 @@ const recipes = [
   {
     id: "tea-lemonade", name: "Tea Lemonade", category: "Teas/Lemonade", icon: "🍋" ,
     description: "A simple cup of lemonade.", temperatures: ["Iced"],
-    prepTime: "1-2 min", method: "Built / iced",
+    image: "images/jpg", prepTime: "1-2 min", method: "Built / iced",
     sizes: {
       "12oz": [{name: "Syrup Flavor", amount: "2 pumps"}, { name: "Lemonade", amount: "100mL" }, { name: "Black/Green Tea", amount: "100mL" },{name: "Ice", amount: "Fill with ice"}],
       "16oz": [{name: "Syrup Flavor", amount: "3 pumps"}, { name: "Lemonade", amount: "120mL" }, { name: "Black/Green Tea", amount: "120mL" },{name: "Ice", amount: "Fill with ice"}],
@@ -1073,7 +1073,7 @@ const recipes = [
   {
     id: "lemonade", name: "Lemonade", category: "Teas/Lemonade", icon: "🍋" ,
     description: "A simple cup of lemonade.", temperatures: ["Iced"],
-    prepTime: "1-2 min", method: "Built / iced",
+    image: "images/jpg", prepTime: "1-2 min", method: "Built / iced",
     sizes: {
       "12oz": [{name: "Syrup Flavor", amount: "2 pumps"}, { name: "Lemonade", amount: "Fill to the top of logo" }, {name: "Ice", amount: "Fill with ice"}],
       "16oz": [{name: "Syrup Flavor", amount: "3 pumps"}, { name: "Lemonade", amount: "Fill to the top of logo" }, {name: "Ice", amount: "Fill with ice"}],
@@ -1090,7 +1090,7 @@ const recipes = [
   {
     id: "dirty-soda", name: "DIY Dirty Soda", category: "Dirty Sodas", icon: "🥤",
     description: "Large cup only with choice soda with flavors of their choice",
-    prepTime: "1–2 min", method: "Built / iced",
+    image: "images/jpg", prepTime: "1–2 min", method: "Built / iced",
     sizes: {
       "12oz": [{ name: "DIY Dirty Soda", amount: "20 oz" }],
       "16oz": [{ name: "DIY Dirty Soda", amount: "20 oz" }],
@@ -1105,7 +1105,7 @@ const recipes = [
   {
     id: "sweetheart-dirty-soda", name: "Sweetheart Dirty Soda", category: "Dirty Sodas", icon: "🥤",
     description: "Large cup only with choice soda with flavors of their choice",
-    prepTime: "1–2 min", method: "Built / iced",
+    image: "images/jpg", prepTime: "1–2 min", method: "Built / iced",
     sizes: {
       "12oz": [],
       "16oz": [],
@@ -1120,7 +1120,7 @@ const recipes = [
     {
     id: "POG-dirty-soda", name: "POG Dirty Soda", category: "Dirty Sodas", icon: "🥤",
     description: "Large cup only with choice soda with flavors of their choice",
-    prepTime: "1–2 min", method: "Built / iced",
+    image: "images/jpg", prepTime: "1–2 min", method: "Built / iced",
     sizes: {
       "12oz": [],
       "16oz": [],
@@ -1135,7 +1135,7 @@ const recipes = [
   {
     id: "Experiment626-dirty-soda", name: "Experiment626 Dirty Soda", category: "Dirty Sodas", icon: "🥤",
     description: "Large cup only with choice soda with flavors of their choice",
-    prepTime: "1–2 min", method: "Built / iced",
+    image: "images/jpg", prepTime: "1–2 min", method: "Built / iced",
     sizes: {
       "12oz": [],
       "16oz": [],
@@ -1151,7 +1151,7 @@ const recipes = [
    {
     id: "Heihei-dirty-soda", name: "Heihei Dirty Soda", category: "Dirty Sodas", icon: "🥤",
     description: "Large cup only with choice soda with flavors of their choice",
-    prepTime: "1–2 min", method: "Built / iced",
+    image: "images/jpg", prepTime: "1–2 min", method: "Built / iced",
     sizes: {
       "12oz": [],
       "16oz": [],
@@ -1165,7 +1165,7 @@ const recipes = [
     {
     id: "blue-dirty-soda", name: "COOL BLUE Dirty Soda", category: "Dirty Sodas", icon: "🥤",
     description: "Large cup only with choice soda with flavors of their choice",
-    prepTime: "1–2 min", method: "Built / iced",
+    image: "images/jpg", prepTime: "1–2 min", method: "Built / iced",
     sizes: {
       "12oz": [],
       "16oz": [],
@@ -1180,7 +1180,7 @@ const recipes = [
     {
     id: "tropical-dew-dirty-soda", name: "TROPICAL DEW Dirty Soda", category: "Dirty Sodas", icon: "🥤",
     description: "Large cup only with choice soda with flavors of their choice",
-    prepTime: "1–2 min", method: "Built / iced",
+    image: "images/jpg", prepTime: "1–2 min", method: "Built / iced",
     sizes: {
       "12oz": [],
       "16oz": [],
@@ -1194,7 +1194,7 @@ const recipes = [
     {
     id: "cherry-cola-dirty-soda", name: "CHERRY COLA Dirty Soda", category: "Dirty Sodas", icon: "🥤",
     description: "Large cup only with choice soda with flavors of their choice",
-    prepTime: "1–2 min", method: "Built / iced",
+    image: "images/jpg", prepTime: "1–2 min", method: "Built / iced",
     sizes: {
       "12oz": [],
       "16oz": [],
@@ -1209,7 +1209,7 @@ const recipes = [
     {
     id: "dr-chill-dirty-soda", name: "DR. CHILL Dirty Soda", category: "Dirty Sodas", icon: "🥤",
     description: "Large cup only with choice soda with flavors of their choice",
-    prepTime: "1–2 min", method: "Built / iced",
+    image: "images/jpg", prepTime: "1–2 min", method: "Built / iced",
     sizes: {
       "12oz": [],
       "16oz": [],
@@ -1227,7 +1227,7 @@ const recipes = [
   {
     id: "pink-milk", name: "Pink Milk", category: "Keiki", icon: "",
     description: "A delightful blend of strawberry and milk",
-    prepTime: "1–2 min", method: "Built / iced",
+    image: "images/jpg", prepTime: "1–2 min", method: "Built / iced",
     sizes: {
       "12oz": [{ name: "Strawberry Dropper", amount: "2 Full droppers" }, { name: "Pink Dropper", amount: "1 Full dropper" }, { name: "Milk", amount: "3/4 way" }, { name: "Ice", amount: "Fill with ice" }],
     },
@@ -1239,7 +1239,7 @@ const recipes = [
   {
     id: "blue-milk", name: "Blue Milk", category: "Keiki", icon: "",
     description: "A delightful blend of blue and strawberry flavored milk",
-    prepTime: "1–2 min", method: "Built / iced",
+    image: "images/jpg", prepTime: "1–2 min", method: "Built / iced",
     sizes: {
       "12oz": [{ name: "Strawberry Dropper", amount: "2 Full droppers" }, { name: "Blue Dropper", amount: "1 Full dropper" }, { name: "Milk", amount: "3/4 way" }, { name: "Ice", amount: "Fill with ice" }],
     },
@@ -1251,7 +1251,7 @@ const recipes = [
   {
     id: "chocolate-milk", name: "Chocolate Milk", category: "Keiki", icon: "",
     description: "A delightful blend of chocolate and milk",
-    prepTime: "1–2 min", method: "Built / iced",
+    image: "images/jpg", prepTime: "1–2 min", method: "Built / iced",
     sizes: {
       "12oz": [{ name: "Hersheys Chocolate Syrup", amount: "15mL" }, { name: "Milk", amount: "3/4 way" }, { name: "Ice", amount: "Fill with ice" }],
     },
@@ -1263,7 +1263,7 @@ const recipes = [
   {
     id: "hot-chocolate-milk", name: "Hot Chocolate Milk", category: "Keiki", icon: "",
     description: "A delightful blend of chocolate and milk", temperatures: ["Hot"],
-    prepTime: "1–2 min", method: "Hot",
+    image: "images/jpg", prepTime: "1–2 min", method: "Hot",
     sizes: {
       "12oz": [{ name: "Hersheys Chocolate Syrup", amount: "15mL" }, { name: "Milk", amount: "8oz" }],
     },
@@ -1278,7 +1278,7 @@ const recipes = [
   {
     id: "batch-matcha", name: "Batch Matcha", category: "Batch Recipes", icon: "🍵",
     description: "A simple batch of matcha for multiple drinks.",
-    prepTime: "5–10 min", method: "Batch",
+    image: "images/jpg", prepTime: "5–10 min", method: "Batch",
     sizes: {
       "Batch": [{ name: "Matcha Powder", amount: "60g" }, { name: "RO Water", amount: "900mL" }],
     },
@@ -1291,7 +1291,7 @@ const recipes = [
   {
     id: "cloud-batch", name: "Batch Cloud", category: "Batch Recipes", icon: "☁️",
     description: "Cold foam topper recipes",
-    prepTime: "5–10 min", method: "Batch",
+    image: "images/jpg", prepTime: "5–10 min", method: "Batch",
     sizes: {
       "Cloud Base": [{ name: "Heavy Cream", amount: "24 floz" }, { name: "Powdered Sugar", amount: "2 floz" }, { name: "Vanilla Extract", amount: "Splash" }],
       "Sweet Cloud": [{ name: "Heavy Cream", amount: "15 floz" }, { name: "Powdered Sugar", amount: "1 floz" }, { name: "Cond Mix", amount: "8 floz" }],
@@ -1305,7 +1305,7 @@ const recipes = [
   {
     id: "vog-matcha", name: "Vog Matcha", category: "Batch Recipes", icon: "🍵",
     description: "Matcha paste for Big Island Vog drink.",
-    prepTime: "5–10 min", method: "Batch",
+    image: "images/jpg", prepTime: "5–10 min", method: "Batch",
     sizes: {
       "1 Bottle": [{ name: "Matcha Powder", amount: "50g" }, { name: "RO Water", amount: "400mL" }],
     },
@@ -1317,7 +1317,7 @@ const recipes = [
   {
     id: "cond-mix", name: "Cond Mix", category: "Batch Recipes", icon: "",
     description: "Condensed milk mix for various drinks.",
-    prepTime: "2-3 min", method: "Batch",
+    image: "images/jpg", prepTime: "2-3 min", method: "Batch",
     sizes: {
       "Batch": [{ name: "Condensed Milk", amount: "1 can" }, { name: "Evaporated Milk", amount: "1 can" }],
     },
@@ -1328,7 +1328,7 @@ const recipes = [
   {
     id: "black-sugar-syrup", name: "Black Sugar Syrup", category: "Batch Recipes", icon: "",
     description: "Black sugar syrup for various drinks.",
-    prepTime: "5 mins", method: "Batch",
+    image: "images/jpg", prepTime: "5 mins", method: "Batch",
     sizes: {
       "Batch": [{ name: "Black Sugar", amount: "1 bag" }, { name: "RO Water", amount: "3.5 cups" }],
     },
@@ -1339,7 +1339,7 @@ const recipes = [
   {
     id: "earl-grey-syrup", name: "Earl Grey Syrup", category: "Batch Recipes", icon: "",
     description: "Earl Grey syrup for various drinks.",
-    prepTime: "5 mins", method: "Batch",
+    image: "images/jpg", prepTime: "5 mins", method: "Batch",
     sizes: {
       "Batch": [{ name: "Earl Grey Loose Leaf Tea", amount: "2 Heaping Scoops" }, { name: "Hot RO Water (195ºF)", amount: "4 cups" }, {name: "Sugar", amount: "1 cup"}],
     },
@@ -1350,7 +1350,7 @@ const recipes = [
   {
     id: "nana-syrup", name: "Nana Syrup", category: "Batch Recipes", icon: "🍌",
     description: "Nana syrup for various drinks.",
-    prepTime: "5 mins", method: "Batch",
+    image: "images/jpg", prepTime: "5 mins", method: "Batch",
     sizes: {
       "Batch": [{ name: "Ripe Bananas", amount: "6" }, { name: "RO Water", amount: "2 cups"}, {name: "Brown Sugar", amount: "2 cups"}, {name: "Cinnamon Powder", amount: "2 TSP"}],
     },
@@ -1361,7 +1361,7 @@ const recipes = [
   {
     id: "nana-custard", name: "Nana Custard Topping", category: "Batch Recipes", icon: "🍌",
     description: "Nana custard TOPPINGfor various drinks.",
-    prepTime: "3 mins", method: "Batch",
+    image: "images/jpg", prepTime: "3 mins", method: "Batch",
     sizes: {
       "Batch": [{ name: "Banana Syrup", amount: "1.5 cups" }, {name: "Custard Base", amount: "Fill to 4 cups"}],
     },
@@ -1372,7 +1372,7 @@ const recipes = [
   {
     id: "batch-tea", name: "Batch Tea", category: "Batch Recipes", icon: "",
     description: "Batch tea for various drinks.",
-    prepTime: "5 mins", method: "Batch",
+    image: "images/jpg", prepTime: "5 mins", method: "Batch",
     sizes: {
       "Green Tea": [{ name: "Green Tea Bags", amount: "8 bags" }, { name: "Hot RO Water (185ºF)", amount: "4 cups" }, {name: "Steep Time", amount: "7 minutes"}, { name: "Storage Jar", amount: "1 Gallon Glass Jar" }],
       "Black Tea": [{ name: "Black Tea Bags", amount: "8 bags" }, { name: "Hot RO Water (195ºF)", amount: "4 cups" }, {name: "Steep Time", amount: "5 minutes"}, { name: "Storage Jar", amount: "64 oz Mason Pitcher" }],
@@ -1470,8 +1470,11 @@ function renderRecipeSections() {
               type="button"
               data-recipe="${recipe.id}"
               aria-pressed="${activeRecipeId === recipe.id}">
-              <span class="bubble-icon">${recipe.icon || "✳"}</span>
-              <span>
+<span class="bubble-icon">
+  ${recipe.image
+    ? `<img src="${recipe.image}" alt="${recipe.name}" class="bubble-photo">`
+    : (recipe.icon || "✳")}
+</span>              <span>
                 <span class="bubble-name">${recipe.name}</span>
                 <span class="bubble-category">${recipe.category}</span>
               </span>
@@ -1601,14 +1604,28 @@ function renderRecipePanel() {
   ? Object.keys(recipe.sizes)
   : ["12oz", "16oz", "20oz"];
 
+
+
 if (!sizeOptions.includes(activeSize)) {
   activeSize = sizeOptions[0];
 }
 
   recipePanel.className = "recipe-panel";
-  recipePanel.innerHTML = `
-    <div class="recipe-topline"><p class="eyebrow">RECIPE DETAILS</p><span class="recipe-category-tag">${recipe.category}</span></div>
-    <h2 class="recipe-name">${recipe.name}</h2><p class="recipe-description">${recipe.description || ""}</p>
+ recipePanel.innerHTML = `
+  <div class="recipe-topline">
+    <p class="eyebrow">RECIPE DETAILS</p>
+    <span class="recipe-category-tag">${recipe.category}</span>
+  </div>
+
+  <h2 class="recipe-name">${recipe.name}</h2>
+  <p class="recipe-description">${recipe.description || ""}</p>
+
+  ${recipe.image ? `
+    <div class="recipe-image-container">
+      <img src="${recipe.image}" alt="${recipe.name}" class="recipe-detail-photo">
+    </div>
+  ` : ""}
+
    ${recipe.category === "Batch Recipes"
   ? `
     <p class="size-label">BATCH SIZE</p>
@@ -1622,6 +1639,7 @@ if (!sizeOptions.includes(activeSize)) {
         </button>
       `).join("")}
     </div>
+    
   `
   : `
     <p class="size-label">CUP SIZE</p>
@@ -1631,7 +1649,9 @@ if (!sizeOptions.includes(activeSize)) {
       ).join("")}
     </div>
   `
-}
+    }
+
+
    ${recipe.category !== "Batch Recipes" ? `
   <p class="size-label">TEMPERATURE</p>
   <div class="size-switch temperature-switch" role="group" aria-label="Drink temperature">
@@ -1656,16 +1676,63 @@ if (!sizeOptions.includes(activeSize)) {
   </div>
 ` : ""}
 
-    <div class="recipe-stats"><span class="stat">⏱ <strong>${recipe.prepTime || "—"}</strong></span><span class="stat">Method: <strong>${activeTemperature === "Hot" ? "Hot preparation" : (recipe.method || "Iced preparation")}</strong></span></div>
-    <h3 class="detail-heading">Ingredients <span></span></h3>
-    <ul class="ingredient-list">${ingredients.map(item => `<li><span>${item.name}</span><span>${item.amount}</span></li>`).join("")}</ul>
-    <h3 class="detail-heading">Preparation</h3><ol class="steps">${steps.map(step => `<li>${step}</li>`).join("")}</ol>
-    ${recipe.note ? `<div class="recipe-note"><strong>Note:</strong> ${recipe.note}</div>` : ""}
-  `;
 
-  recipePanel.querySelectorAll("[data-size]").forEach(button => button.addEventListener("click", () => { activeSize = button.dataset.size; renderRecipePanel(); }));
-  recipePanel.querySelectorAll("[data-temperature]").forEach(button => button.addEventListener("click", () => { activeTemperature = button.dataset.temperature; renderRecipePanel(); }));
-  recipePanel.querySelectorAll("[data-modifier]").forEach(select => select.addEventListener("change", () => { selectedModifiers[select.dataset.modifier] = select.value; renderRecipePanel(); }));
+${recipe.image ? `
+  <div class="recipe-image-container">
+    <img src="${recipe.image}" alt="${recipe.name}" class="recipe-detail-photo">
+  </div>
+` : ""}
+
+<div class="recipe-stats">
+  <span class="stat">
+    ⏱ <strong>${recipe.prepTime || "—"}</strong>
+  </span>
+  <span class="stat">
+    Method: <strong>${activeTemperature === "Hot"
+      ? "Hot preparation"
+      : (recipe.method || "Iced preparation")}</strong>
+  </span>
+</div>
+
+<h3 class="detail-heading">Ingredients <span></span></h3>
+<ul class="ingredient-list">
+  ${ingredients.map(item => `
+    <li><span>${item.name}</span><span>${item.amount}</span></li>
+  `).join("")}
+</ul>
+
+<h3 class="detail-heading">Preparation</h3>
+<ol class="steps">
+  ${steps.map(step => `<li>${step}</li>`).join("")}
+</ol>
+
+${recipe.note ? `
+  <div class="recipe-note"><strong>Note:</strong> ${recipe.note}</div>
+  `
+   : 
+   ""
+  }`;
+
+recipePanel.querySelectorAll("[data-size]").forEach(button =>
+  button.addEventListener("click", () => {
+    activeSize = button.dataset.size;
+    renderRecipePanel();
+  })
+);
+
+recipePanel.querySelectorAll("[data-temperature]").forEach(button =>
+  button.addEventListener("click", () => {
+    activeTemperature = button.dataset.temperature;
+    renderRecipePanel();
+  })
+);
+
+recipePanel.querySelectorAll("[data-modifier]").forEach(select =>
+  select.addEventListener("change", () => {
+    selectedModifiers[select.dataset.modifier] = select.value;
+    renderRecipePanel();
+  })
+);
 }
 
 searchInput.addEventListener("input", event => {
