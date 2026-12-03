@@ -60,6 +60,44 @@ const recipes = [
     steps: ["Add the syrup, espresso, and milk to the cup then stir well", "Scoop in ice leaving space at the top", "Top with ChantillyCustard."],
   },
 
+  // PEPPERMINT WHITE MOCHA LATTE
+  {
+    id: "peppermint-white-mocha", name: "Peppermint White Mocha Latte", category: "Monthly Specials", icon: "🍫",
+    description: "A white mocha and peppermint latte with your choice of milk.", temperatures: ["Hot", "Iced"],
+    prepTime: "2–3 min", method: "Hot or Iced",
+    sizes: {
+      "12oz": {
+        Hot: [
+          {name: "Peppermint Syrup", amount: "1 pump"}, { name: "White Chocolate Syrup", amount: "1 pump" }, {name: "Espresso Shot", amount: "2 shots"}, { name: "Milk", amount: "9oz" }
+        ],
+       "Iced": [{name: "Peppermint Syrup", amount: "1 pump"}, { name: "White Chocolate Syrup", amount: "1 pump" }, {name: "Espresso Shot", amount: "2 shots"}, { name: "Milk", amount: "120mL" },{ name: "Ice", amount: "As needed" }]
+    },
+      "16oz": {
+        Hot: [
+          {name: "Peppermint Syrup", amount: "2 pumps"}, { name: "White Chocolate Syrup", amount: "1.5 pumps" }, {name: "Espresso Shot", amount: "2 shots"}, { name: "Milk", amount: "9oz" }
+        ],
+        Iced:[
+          {name: "Peppermint Syrup", amount: "2 pumps"}, { name: "White Chocolate Syrup", amount: "1.5 pumps" }, {name: "Espresso Shot", amount: "2 shots"}, { name: "Milk", amount: "170mL" }, { name: "Ice", amount: "As needed" }
+        ]
+      },
+      "20oz": {
+        Iced: [
+          {name: "Peppermint Syrup", amount: "3 pumps"}, { name: "White Chocolate Syrup", amount: "2 pumps" }, {name: "Espresso Shot", amount: "4 shots"}, { name: "Milk", amount: "250mL" }, { name: "Ice", amount: "As needed" }
+        ]
+      }
+    },
+    preparation: {
+      Hot: [
+        "Pump syrups into the cup", "Pour espresso into the syrup", "Steam milk, wipe the steam wand well, and purge wand", "Circle the milk pitcher then pour into the cup leaving 1/4 inch space from the top"
+      ],
+      Iced: [
+        "Pump syrups into the cup", "Pour espresso into the cup, then pour milk", "Sti ", "Fill cup with ice"
+      ]    
+    },
+    note: "You can mix the drink for online orders so it is ready at pickup time. For iced drinks, reduce milk volume by 20mL if the drink has a topping to avoid overflow."
+  },
+
+
 
 
  
@@ -149,9 +187,9 @@ const recipes = [
     sizes: {
       "12oz": {
         Hot: [
-          {name: "Simple Syrup", amount: "2 pumps"}, { name: "Espresso", amount: "2 shots" }, { name: "Matcha Powder", amount: "3g" }, {name: "Hot Kettle Water (165ºF)", amount: "40mL"}, { name: "Milk", amount: "9oz" }
+          {name: "Simple Syrup", amount: "1 pump"}, { name: "Espresso", amount: "2 shots" }, { name: "Matcha Powder", amount: "3g" }, {name: "Hot Kettle Water (165ºF)", amount: "40mL"}, { name: "Milk", amount: "9oz" }
         ],
-       "Iced": [{name: "Simple Syrup", amount: "2 pumps"}, { name: "Espresso", amount: "2 shots" }, { name: "Milk", amount: "130mL" },{ name: "Ice", amount: "As needed" }, { name: "Batch Matcha", amount: "40mL" }]
+       "Iced": [{name: "Simple Syrup", amount: "1 pump"}, { name: "Espresso", amount: "2 shots" }, { name: "Milk", amount: "130mL" },{ name: "Ice", amount: "As needed" }, { name: "Batch Matcha", amount: "40mL" }]
     },
       "16oz": {
         Hot: [
@@ -163,7 +201,7 @@ const recipes = [
       },
       "20oz": {
         Iced: [
-          {name: "Simple Syrup", amount: "4 pumps"}, { name: "Espresso", amount: "4 shots" }, { name: "Milk", amount: "220mL" }, { name: "Ice", amount: "As needed" }, { name: "Batch Matcha", amount: "80mL" }
+          {name: "Simple Syrup", amount: "3 pumps"}, { name: "Espresso", amount: "4 shots" }, { name: "Milk", amount: "220mL" }, { name: "Ice", amount: "As needed" }, { name: "Batch Matcha", amount: "80mL" }
         ]
       }
     },
