@@ -51,7 +51,7 @@ const recipes = [
   {
     id: "matcha-chantilly-latte", name: "Matcha Chantilly Latte", category: "Monthly Specials", icon: "抹",
     description: "Matcha latte topped with a chantilly custard", temperatures: ["Iced"],
-    image: "images/matcha-chantilly-latte.png", prepTime: "2-3 min", method: "Layered / iced",
+    image: "images/chantilly-matcha.png", prepTime: "2-3 min", method: "Layered / iced",
     sizes: {
       "12oz": [{name: "Simple Syrup", amount: "1 pump"}, { name: "Batcha Matcha", amount: "50mL" }, { name: "Milk", amount: "120mL" }, { name: "Chantilly Custard", amount: "2.5 floz" }, { name: "Ice", amount: "Fill with 1 inch space" }],
       "16oz": [{name: "Simple Syrup", amount: "2 pumps"}, { name: "Batcha Matcha", amount: "70mL" }, { name: "Milk", amount: "150mL" }, { name: "Chantilly Custard", amount: "3 floz" }, { name: "Ice", amount: "Fill with 1 inch space" }],
