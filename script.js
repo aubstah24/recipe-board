@@ -62,42 +62,56 @@ const recipes = [
 
   // PEPPERMINT WHITE MOCHA LATTE
   {
-    id: "peppermint-white-mocha", name: "Peppermint White Mocha Latte", category: "Monthly Specials", icon: "🍫",
-    description: "A white mocha and peppermint latte with your choice of milk.", temperatures: ["Hot", "Iced"],
-    prepTime: "2–3 min", method: "Hot or Iced",
-    sizes: {
+    id: "peppermint-white-mocha-latte", name: "Peppermint White Mocha Latte", category: "Espresso Lattes", icon: "🍫",
+    description: "Espresso and white chocolate and peppermint.", temperatures: ["Hot", "Iced"],
+    prepTime: "2–3 min", method: "Espresso / hot or iced",
+   sizes: {
       "12oz": {
         Hot: [
-          {name: "Peppermint Syrup", amount: "1 pump"}, { name: "White Chocolate Syrup", amount: "1 pump" }, {name: "Espresso Shot", amount: "2 shots"}, { name: "Milk", amount: "9oz" }
+          { name: "Hollander White Chocolate syrup", amount: "1 pump" },
+          { name: "Espresso", amount: "2 shots" },
+          { name: "Whole milk", amount: "9oz" },
+          { name: "Peppermint Topping", amount: "1 pump Peppermint + VANILLA CLOUD" },
+          {name: "Peppermint Dust", amount: "Small Sprinkle" }
         ],
-       "Iced": [{name: "Peppermint Syrup", amount: "1 pump"}, { name: "White Chocolate Syrup", amount: "1 pump" }, {name: "Espresso Shot", amount: "2 shots"}, { name: "Milk", amount: "120mL" },{ name: "Ice", amount: "As needed" }]
+        Iced: [
+          { name: "Hollander White Chocolate syrup", amount: "1 pump" }, { name: "Espresso", amount: "2 shots" }, { name: "Milk", amount: "120mL"},  {name: "Ice", amount: "Fill with ice"},    { name: "Peppermint Topping", amount: "1 pump Peppermint + VANILLA CLOUD" },
+          {name: "Peppermint Dust", amount: "Small Sprinkle" }
+      ]
     },
       "16oz": {
         Hot: [
-          {name: "Peppermint Syrup", amount: "2 pumps"}, { name: "White Chocolate Syrup", amount: "1.5 pumps" }, {name: "Espresso Shot", amount: "2 shots"}, { name: "Milk", amount: "9oz" }
+          { name: "Hollander White Chocolate syrup", amount: "1.5 pumps" },
+          { name: "Espresso", amount: "2 shots" },
+          { name: "Whole milk", amount: "10oz" },
+             { name: "Peppermint Topping", amount: "2 pumps Peppermint + VANILLA CLOUD" },
+          {name: "Peppermint Dust", amount: "Small Sprinkle" }
         ],
         Iced:[
-          {name: "Peppermint Syrup", amount: "2 pumps"}, { name: "White Chocolate Syrup", amount: "1.5 pumps" }, {name: "Espresso Shot", amount: "2 shots"}, { name: "Milk", amount: "170mL" }, { name: "Ice", amount: "As needed" }
+          { name: "Hollander White Chocolate syrup", amount: "1.5 pumps" }, { name: "Espresso", amount: "2 shots" }, { name: "Milk", amount: "170mL" },  {name: "Ice", amount: "Fill with ice"},
+             { name: "Peppermint Topping", amount: "2 pumps Peppermint + VANILLA CLOUD" },
+          {name: "Peppermint Dust", amount: "Small Sprinkle" }
         ]
       },
       "20oz": {
         Iced: [
-          {name: "Peppermint Syrup", amount: "3 pumps"}, { name: "White Chocolate Syrup", amount: "2 pumps" }, {name: "Espresso Shot", amount: "4 shots"}, { name: "Milk", amount: "250mL" }, { name: "Ice", amount: "As needed" }
+          { name: "Hollander White Chocolate syrup", amount: "2 pumps" }, { name: "Espresso", amount: "4 shots" }, { name: "Milk", amount: "230mL (200mL for drinks with a topping)"}, {name: "Ice", amount: "Fill with ice"}, ,
+             { name: "Peppermint Topping", amount: "2 pumps Peppermint + VANILLA CLOUD" },
+          {name: "Peppermint Dust", amount: "Small Sprinkle" }
         ]
       }
     },
     preparation: {
       Hot: [
-        "Pump syrups into the cup", "Pour espresso into the syrup", "Steam milk, wipe the steam wand well, and purge wand", "Circle the milk pitcher then pour into the cup leaving 1/4 inch space from the top"
+        "Pump syrup into the cup", "Pull espresso shots and empty over the syrup into the cup", "Stir to incorporate the white chocolate", "Steam milk, wipe the steam wand well, and purge wand", "Circle the milk pitcher then pour into the cup leaving 1/4 inch space from the top", "Whip together with frother the peppermint topping then scoop onto drink", "Sprinkle with peppermint dust"
       ],
       Iced: [
-        "Pump syrups into the cup", "Pour espresso into the cup, then pour milk", "Sti ", "Fill cup with ice"
+        "Pump syrup into the cup", "Pull espresso shots and empty over the syrup", "Stir to incorporate the white chocolate", "Pour in the milk and stir again", "Fill with ice", "Whip together with frother the peppermint topping then scoop onto drink", "Sprinkle with peppermint dust"
       ]    
     },
-    note: "You can mix the drink for online orders so it is ready at pickup time. For iced drinks, reduce milk volume by 20mL if the drink has a topping to avoid overflow."
+    note: "For iced drinks, use the lower milk volume if the drink has a topping to avoid overflow."
+
   },
-
-
 
 
  
@@ -111,13 +125,13 @@ const recipes = [
     sizes: {
       "12oz": {
         Hot: [
-          {name: "Simple Syrup", amount: "2 pumps"}, { name: "Matcha Powder", amount: "4g" }, {name: "Hot Kettle Water", amount: "50mL"}, { name: "Milk", amount: "9oz" }
+          {name: "Simple Syrup", amount: "2 pumps"}, { name: "Matcha Powder", amount: "3.5g" }, {name: "Hot Kettle Water", amount: "50mL"}, { name: "Milk", amount: "9oz" }
         ],
        "Iced": [{name: "Simple Syrup", amount: "2 pumps"}, { name: "Batch Matcha", amount: "50mL" }, { name: "Milk", amount: "120mL" },{ name: "Ice", amount: "As needed" }]
     },
       "16oz": {
         Hot: [
-         {name: "Simple Syrup", amount: "2 pumps"}, { name: "Matcha Powder", amount: "6g" }, {name: "Hot Kettle Water", amount: "70mL"}, { name: "Milk", amount: "10oz" }
+         {name: "Simple Syrup", amount: "2 pumps"}, { name: "Matcha Powder", amount: "4.7g" }, {name: "Hot Kettle Water", amount: "70mL"}, { name: "Milk", amount: "10oz" }
         ],
         Iced:[
           {name: "Simple Syrup", amount: "2 pumps"},{ name: "Batch Matcha", amount: "70mL" }, { name: "Milk", amount: "170mL" }, { name: "Ice", amount: "As needed" }
@@ -187,13 +201,13 @@ const recipes = [
     sizes: {
       "12oz": {
         Hot: [
-          {name: "Simple Syrup", amount: "1 pump"}, { name: "Espresso", amount: "2 shots" }, { name: "Matcha Powder", amount: "3g" }, {name: "Hot Kettle Water (165ºF)", amount: "40mL"}, { name: "Milk", amount: "9oz" }
+          {name: "Simple Syrup", amount: "1 pump"}, { name: "Espresso", amount: "2 shots" }, { name: "Matcha Powder", amount: "3.5g" }, {name: "Hot Kettle Water (165ºF)", amount: "40mL"}, { name: "Milk", amount: "9oz" }
         ],
        "Iced": [{name: "Simple Syrup", amount: "1 pump"}, { name: "Espresso", amount: "2 shots" }, { name: "Milk", amount: "130mL" },{ name: "Ice", amount: "As needed" }, { name: "Batch Matcha", amount: "40mL" }]
     },
       "16oz": {
         Hot: [
-         {name: "Simple Syrup", amount: "2 pumps"}, { name: "Espresso", amount: "2 shots" }, { name: "Matcha Powder", amount: "6g" }, {name: "Hot Kettle Water (165ºF)", amount: "70mL"}, { name: "Milk", amount: "10oz" }
+         {name: "Simple Syrup", amount: "2 pumps"}, { name: "Espresso", amount: "2 shots" }, { name: "Matcha Powder", amount: "4.7g" }, {name: "Hot Kettle Water (165ºF)", amount: "70mL"}, { name: "Milk", amount: "10oz" }
         ],
         Iced:[
           {name: "Simple Syrup", amount: "2 pumps"}, { name: "Espresso", amount: "2 shots" }, { name: "Milk", amount: "170mL" }, { name: "Ice", amount: "As needed" }, { name: "Batch Matcha", amount: "60mL" }
@@ -238,7 +252,7 @@ const recipes = [
     sizes: {
       "12oz": {
         Hot: [
-          {name: "Cond Mix", amount: "20mL"}, {name: "Simple Syrup", amount: "1 pump"}, { name: "Matcha Powder", amount: "4g" }, {name: "Hot Kettle Water", amount: "50mL"}, {name: "Ube", amount: "1 Full Dropper"}, { name: "Milk", amount: "9oz" }
+          {name: "Cond Mix", amount: "20mL"}, {name: "Simple Syrup", amount: "1 pump"}, { name: "Matcha Powder", amount: "3.5g" }, {name: "Hot Kettle Water", amount: "50mL"}, {name: "Ube", amount: "1 Full Dropper"}, { name: "Milk", amount: "9oz" }
         ],
        "Iced": [
         {name: "Cond Mix", amount: "20mL"}, { name: "Milk", amount: "120mL" },{name: "Ube", amount: "1 Full Dropper"}, { name: "Ice", amount: "As needed" }, { name: "Batch Matcha", amount: "50mL" }
@@ -246,7 +260,7 @@ const recipes = [
     },
       "16oz": {
         Hot: [
-         {name: "Cond Mix", amount: "20mL"}, {name: "Simple Syrup", amount: "1 pump"}, { name: "Matcha Powder", amount: "6g" }, {name: "Hot Kettle Water", amount: "70mL"}, {name: "Ube", amount: "1 Full Dropper"},{ name: "Milk", amount: "10oz" }
+         {name: "Cond Mix", amount: "20mL"}, {name: "Simple Syrup", amount: "1 pump"}, { name: "Matcha Powder", amount: "4.7g" }, {name: "Hot Kettle Water", amount: "70mL"}, {name: "Ube", amount: "1 Full Dropper"},{ name: "Milk", amount: "10oz" }
         ],
         Iced:[
           {name: "Cond Mix", amount: "20mL"}, { name: "Milk", amount: "170mL" }, {name: "Ube", amount: "1 Full Dropper"},{ name: "Ice", amount: "As needed" }, { name: "Batch Matcha", amount: "70mL" }
@@ -298,6 +312,81 @@ const recipes = [
     steps: ["Add the syrup, matcha, and milk to the cup then stir well", "Scoop in ice leaving space at the top", "Top with Nana Custard."],
     note: "For Less sweet or No added sweetener, omit the honey syrup."
   },
+
+   // MATCHA EINSPANNER
+  {    id: "matcha-einspanner", name: "Matcha Einspänner", category: "Matcha", icon: "抹",
+    description: "matcha latte with einspanner topping", temperatures: ["Hot", "Iced"],
+    prepTime: "2–3 min", method: "Espresso / hot or iced",
+   sizes: {
+      "12oz": {
+        Hot: [
+          {name: "Simple Syrup", amount: "1 pump"}, { name: "Matcha Powder", amount: "3.5g" }, {name: "Hot Kettle Water", amount: "50mL"}, { name: "Milk", amount: "9oz" }, {name: "Vanilla Cloud", amount: "WHIP until thick"}
+        ],
+       "Iced": [ { name: "Milk", amount: "120mL" }, {name: "Cond Mix", amount: "10mL"},{ name: "Ice", amount: "3/4 full" }, {name: "Vanilla Cloud", amount: "WHIP until thick"}, { name: "Batch Matcha", amount: "50mL" }, {name: "Simple Syrup", amount: "1 pump"}]
+    },
+      "16oz": {
+        Hot: [
+         {name: "Simple Syrup", amount: "1 pump"}, { name: "Matcha Powder", amount: "4.7g" }, {name: "Hot Kettle Water", amount: "70mL"}, { name: "Milk", amount: "8oz" }, {name: "Vanilla Cloud", amount: "WHIP until thick"}
+        ],
+        Iced:[
+{ name: "Milk", amount: "150mL" }, {name: "Cond Mix", amount: "10mL"},{ name: "Ice", amount: "3/4 full" }, {name: "Vanilla Cloud", amount: "WHIP until thick"}, { name: "Batch Matcha", amount: "70mL" }, {name: "Simple Syrup", amount: "1 pump"}        ]
+      },
+      "20oz": {
+        Iced: [
+{ name: "Milk", amount: "220mL" }, {name: "Cond Mix", amount: "20mL"},{ name: "Ice", amount: "3/4 full" }, {name: "Vanilla Cloud", amount: "WHIP until thick"}, { name: "Batch Matcha", amount: "90mL" }, {name: "Simple Syrup", amount: "2 pumps"}        ]
+      }
+    },
+    preparation: {
+      Hot: [
+        "Pump syrup into the cup", "Whisk matcha with hot water until smooth then pour over the syrup in the cup", "Steam milk, wipe the steam wand well, and purge wand", "Circle the milk pitcher then pour into the cup leaving 1/4 inch space from the top"
+      ],
+      Iced: [
+        "Pour in the milk", "Fill with ice", "Squeeze batch matcha over the ice for layered effect"
+      ]    
+    },
+    note: "For iced drinks, use the lower milk volume if the drink has a topping to avoid overflow."
+
+  },
+
+  // HOJICHA EINSPANNER
+  {
+    id: "hojicha-einspanner", name: "Hojicha Einspänner", category: "Matcha", icon: "抹",
+    description: "A smooth hojicha latte with your choice of milk.", temperatures: ["Hot", "Iced"],
+    prepTime: "2–3 min", method: "Layered / Hot or Iced",
+    sizes: {
+      "12oz": {
+        Hot: [
+          {name: "Simple Syrup", amount: "2 pumps"}, { name: "Hojicha Powder", amount: "3g" }, {name: "Hot Kettle Water (175ºF)", amount: "50mL"}, { name: "Milk", amount: "9oz" }, {name: "Vanilla Cloud", amount: "WHIP until thick"}
+        ],
+       "Iced": [{ name: "Milk", amount: "120mL" }, {name: "Cond Mix", amount: "10mL"}, { name: "Ice", amount: "3/4 full" }, {name: "Vanilla Cloud", amount: "WHIP until thick"}, {name: "Simple Syrup", amount: "1 pump"}, { name: "Hojicha Powder", amount: "3g" }, {name: "Hot Kettle Water (175ºF)", amount: "50mL"}]
+    },
+      "16oz": {
+        Hot: [
+        { name: "Hojicha Powder", amount: "4g" }, {name: "Hot Kettle Water (175ºF)", amount: "70mL"}, {name: "Simple Syrup", amount: "2 pumps"}, { name: "Milk", amount: "10oz" }, {name: "Vanilla Cloud", amount: "WHIP until thick"}
+        ],
+        Iced:[
+          { name: "Milk", amount: "150mL" }, {name: "Cond Mix", amount: "10mL"}, { name: "Ice", amount: "3/4 full" }, {name: "Vanilla Cloud", amount: "WHIP until thick"}, {name: "Simple Syrup", amount: "1 pump"}, { name: "Hojicha Powder", amount: "4g" }, {name: "Hot Kettle Water (175ºF)", amount: "70mL"}
+        ]
+      },
+      "20oz": {
+        Iced: [
+          { name: "Milk", amount: "220mL" }, {name: "Cond Mix", amount: "20mL"}, { name: "Ice", amount: "3/4 full" }, {name: "Vanilla Cloud", amount: "WHIP until thick"}, {name: "Simple Syrup", amount: "2 pumps"}, { name: "Hojicha Powder", amount: "6g" }, {name: "Hot Kettle Water (175ºF)", amount: "90mL"}
+        ]
+      }
+    },
+    preparation: {
+      Hot: [
+        "Pump syrup into the cup if requested", "Whisk hojicha with hot water until smooth then pour over the syrup in the cup", "Steam milk, wipe the steam wand well, and purge wand", "Circle the milk pitcher then pour into the cup leaving 1/4 inch space from the top"
+      ],
+      Iced: [
+        "Pour in the milk",  "Whisk hojicha with hot water until smooth then add in the simple syrup", "Fill cup with ice", "Pour hojicha over the ice for layered effect"
+      ]    
+    },
+    note: "You can mix the drink for online orders so it is ready at pickup time. For iced drinks, reduce milk volume by 20mL if the drink has a topping to avoid overflow."
+  },
+
+
+
   
 /* ESPRESSO LATTE DRINKS */
 
@@ -664,6 +753,52 @@ const recipes = [
       ],
       Iced: [
         "Squeeze Cond Mix into the cup", "Pour in the milk", "Add in the ube dropper", "Stir to incorporate the ube", "Fill with ice", "Pull espresso shots and empty over ice to create a layered effect"
+      ]    
+    },
+    note: "For iced drinks, use the lower milk volume if the drink has a topping to avoid overflow."
+
+  },
+
+   // BROWN SUGAR CINNAMON LATTE
+  {
+    id: "brw-sug-cinn-latte", name: "Brown Sugar Cinnamon Latte", category: "Espresso Lattes", icon: "☕",
+    description: "Espresso, brown sugar, cinnamon latte", temperatures: ["Hot", "Iced"],
+    prepTime: "1-2 min", method: "Espresso / hot or iced",
+    sizes: {
+      "12oz": {
+        Hot: [
+          { name: "Brown Sugar Syrup", amount: "2 pumps" },
+          {name: "Cinnamon Powder", amount: "1 shake" },
+          { name: "Espresso", amount: "2 shots" },
+          { name: "Whole milk", amount: "9oz" }
+        ],
+        Iced: [
+          { name: "Brown Sugar Syrup", amount: "2 pumps" }, { name: "Cinnamon Powder", amount: "1 shake" }, { name: "Espresso", amount: "2 shots" }, { name: "Milk", amount: "120mL"},  {name: "Ice", amount: "Fill with ice"}
+      ]
+    },
+      "16oz": {
+        Hot: [
+          { name: "Brown Sugar Syrup", amount: "4 pumps" },
+          {name: "Cinnamon Powder", amount: "2 shakes" },
+          { name: "Espresso", amount: "2 shots" },
+          { name: "Whole milk", amount: "10oz" }
+        ],
+        Iced:[
+          { name: "Brown Sugar Syrup", amount: "4 pumps" }, { name: "Cinnamon Powder", amount: "2 shakes"}, { name: "Espresso", amount: "2 shots" }, { name: "Milk", amount: "170mL" },  {name: "Ice", amount: "Fill with ice"}
+        ]
+      },
+      "20oz": {
+        Iced: [
+          { name: "Brown Sugar Syrup", amount: "5 pumps" }, { name: "Cinnamon Powder", amount: "2 shakes" }, { name: "Espresso", amount: "4 shots" }, { name: "Milk", amount: "230mL (200mL for drinks with a topping)"}, {name: "Ice", amount: "Fill with ice"}
+        ]
+      }
+    },
+    preparation: {
+      Hot: [
+        "Pump syrup into the cup and the cinnamon powder", "Pull espresso shots and pour over the syrup into the cup then swirl cup", "Steam milk, wipe the steam wand well, and purge wand", "Circle the milk pitcher then pour into the cup leaving 1/4 inch space from the top"
+      ],
+      Iced: [
+        "Pump syrup into the cup and the cinnamon powder", "Pull espresso shots and pour over the syrup", "Pour in the milk and stir", "Fill with ice"
       ]    
     },
     note: "For iced drinks, use the lower milk volume if the drink has a topping to avoid overflow."
