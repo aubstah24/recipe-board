@@ -24,7 +24,7 @@ const recipes = [
   {
     id: "matcha-pumpkin-latte", name: "Matcha-Pumpkin Crunch Latte", category: "Monthly Specials", icon: "抹",
     description: "Matcha latte topped with a pumpkin crunch puree.", temperatures: ["Iced"],
-    image: "images/matcha-pumpkin.png", prepTime: "2 min", method: "Layered / iced",
+    image: "images/pumpkin-matcha.png", prepTime: "2 min", method: "Layered / iced",
     sizes: {
       "12oz": [{name: "Pumpkin Crunch", amount: "1 floz"}, { name: "Batch Matcha", amount: "50mL" }, { name: "Milk", amount: "120mL" }, { name: "Ice", amount: "Fill with 1 inch space" }, {name: "Pumpkin Spice", amount: "1 pass" },{ name: "Toffee Bits", amount: "1 scoop" }],
       "16oz": [{name: "Pumpkin Crunch", amount: "1.5 floz"},{ name: "Batch Matcha", amount: "70mL" }, { name: "Milk", amount: "150mL" }, { name: "Ice", amount: "Fill with 1 inch space" }, {name: "Pumpkin Spice", amount: "1 pass" },{ name: "Toffee Bits", amount: "1 scoop" }],
