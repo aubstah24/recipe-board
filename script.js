@@ -904,9 +904,9 @@ const recipes = [
     description: "Espresso latte topped with a salted caramel custard", temperatures: ["Iced"],
     image: "images/salted.png", prepTime: "2-3 min", method: "Layered / iced",
     sizes: {
-      "12oz": [{ name: "Espresso", amount: "2 shots" }, { name: "Milk", amount: "120mL" }, { name: "Caramel Custard Topping", amount: "see paper instructions on Top Fridge" }, { name: "Ice", amount: "Fill with 1 inch space" }],
-      "16oz": [{ name: "Espresso", amount: "2 shots" }, { name: "Milk", amount: "150mL" }, { name: "Caramel Custard Topping", amount: "see paper instructions on Top Fridge" }, { name: "Ice", amount: "Fill with 1 inch space" }],
-      "20oz": [{ name: "Espresso", amount: "4 shots" }, { name: "Milk", amount: "200mL" }, { name: "Caramel Custard Topping", amount: "see paper instructions on Top Fridge" }, { name: "Ice", amount: "Fill with 1 inch space" }]
+      "12oz": [{ name: "Milk", amount: "120mL" }, {name: "Maldon Salt", amount: "1 spoon" }, { name: "Espresso", amount: "2 shots" }, { name: "Ice", amount: "Fill with 1 inch space" }, { name: "Caramel Custard Topping", amount: "see paper instructions on Top Fridge" }],
+      "16oz": [{ name: "Milk", amount: "150mL" }, {name: "Maldon Salt", amount: "1 spoon" }, { name: "Espresso", amount: "2 shots" }, { name: "Ice", amount: "Fill with 1 inch space" }, { name: "Caramel Custard Topping", amount: "see paper instructions on Top Fridge" }],
+      "20oz": [{ name: "Milk", amount: "200mL" }, {name: "Maldon Salt", amount: "1 spoon" }, { name: "Espresso", amount: "4 shots" }, { name: "Ice", amount: "Fill with 1 inch space" }, { name: "Caramel Custard Topping", amount: "see paper instructions on Top Fridge" }]
     },
     steps: ["Add the syrup, espresso, and milk to the cup then stir well", "Scoop in ice leaving space at the top", "Top with Custard."],
   },
@@ -918,9 +918,9 @@ const recipes = [
     description: "Espresso latte topped with a salted maple custard", temperatures: ["Iced"],
     image: "images/salted.png", prepTime: "2-3 min", method: "Layered / iced",
     sizes: {
-      "12oz": [{ name: "Espresso", amount: "2 shots" }, { name: "Milk", amount: "120mL" }, { name: "Maple Custard Topping", amount: "see paper instructions on Top Fridge" }, { name: "Ice", amount: "Fill with 1 inch space" }],
-      "16oz": [{ name: "Espresso", amount: "2 shots" }, { name: "Milk", amount: "150mL" }, { name: "Maple Custard Topping", amount: "see paper instructions on Top Fridge" }, { name: "Ice", amount: "Fill with 1 inch space" }],
-      "20oz": [{ name: "Espresso", amount: "4 shots" }, { name: "Milk", amount: "200mL" }, { name: "Maple Custard Topping", amount: "see paper instructions on Top Fridge" }, { name: "Ice", amount: "Fill with 1 inch space" }]
+      "12oz": [{ name: "Milk", amount: "120mL" }, {name: "Maldon Salt", amount: "1 spoon" }, { name: "Espresso", amount: "2 shots" }, { name: "Ice", amount: "Fill with 1 inch space" }, { name: "Maple Custard Topping", amount: "see paper instructions on Top Fridge" }],
+      "16oz": [{ name: "Milk", amount: "150mL" }, {name: "Maldon Salt", amount: "1 spoon" }, { name: "Espresso", amount: "2 shots" }, { name: "Ice", amount: "Fill with 1 inch space" }, { name: "Maple Custard Topping", amount: "see paper instructions on Top Fridge" }],
+      "20oz": [{ name: "Milk", amount: "200mL" }, {name: "Maldon Salt", amount: "1 spoon" }, { name: "Espresso", amount: "4 shots" }, { name: "Ice", amount: "Fill with 1 inch space" }, { name: "Maple Custard Topping", amount: "see paper instructions on Top Fridge" }]
     },
     steps: ["Add the syrup, espresso, and milk to the cup then stir well", "Scoop in ice leaving space at the top", "Top with Custard."],
   },
