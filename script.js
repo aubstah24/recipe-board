@@ -69,33 +69,38 @@ const recipes = [
       "12oz": {
         Hot: [
           { name: "Hollander White Chocolate syrup", amount: "1 pump" },
+          {name: "Peppermint Syrup", amount: "2 pumps"},
           { name: "Espresso", amount: "2 shots" },
-          { name: "Whole milk", amount: "9oz" },
-          { name: "Peppermint Topping", amount: "1 pump Peppermint + VANILLA CLOUD" },
+          { name: "Whole milk", amount: "8-9oz" },
           {name: "Peppermint Dust", amount: "Small Sprinkle" }
         ],
         Iced: [
-          { name: "Hollander White Chocolate syrup", amount: "1 pump" }, { name: "Espresso", amount: "2 shots" }, { name: "Milk", amount: "120mL"},  {name: "Ice", amount: "Fill with ice"},    { name: "Peppermint Topping", amount: "1 pump Peppermint + VANILLA CLOUD" },
+          {name: "Peppermint Syrup", amount: "2 pumps"},
+          { name: "Hollander White Chocolate syrup", amount: "1 pump" }, 
+          { name: "Espresso", amount: "2 shots" }, { name: "Milk", amount: "120mL"},  {name: "Ice", amount: "Fill with ice"},    { name: "Peppermint Topping", amount: "1 pump Peppermint + CLOUD BASE" },
           {name: "Peppermint Dust", amount: "Small Sprinkle" }
       ]
     },
       "16oz": {
         Hot: [
-          { name: "Hollander White Chocolate syrup", amount: "1.5 pumps" },
+          { name: "Hollander White Chocolate syrup", amount: "1 pump" },
+          {name: "Peppermint Syrup", amount: "3 pumps"},
           { name: "Espresso", amount: "2 shots" },
           { name: "Whole milk", amount: "10oz" },
-             { name: "Peppermint Topping", amount: "2 pumps Peppermint + VANILLA CLOUD" },
           {name: "Peppermint Dust", amount: "Small Sprinkle" }
         ],
         Iced:[
-          { name: "Hollander White Chocolate syrup", amount: "1.5 pumps" }, { name: "Espresso", amount: "2 shots" }, { name: "Milk", amount: "170mL" },  {name: "Ice", amount: "Fill with ice"},
-             { name: "Peppermint Topping", amount: "2 pumps Peppermint + VANILLA CLOUD" },
+          {name: "Peppermint Syrup", amount: "2 pumps"},
+          { name: "Hollander White Chocolate syrup", amount: "1 pump" }, 
+          { name: "Espresso", amount: "2 shots" }, { name: "Milk", amount: "170mL" },  {name: "Ice", amount: "Fill with ice"},
+             { name: "Peppermint Topping", amount: "2 pumps Peppermint + CLOUD BASE" },
           {name: "Peppermint Dust", amount: "Small Sprinkle" }
         ]
       },
       "20oz": {
         Iced: [
-          { name: "Hollander White Chocolate syrup", amount: "2 pumps" }, { name: "Espresso", amount: "4 shots" }, { name: "Milk", amount: "230mL (200mL for drinks with a topping)"}, {name: "Ice", amount: "Fill with ice"}, ,
+          {name: "Peppermint Syrup", amount: "3 pumps"},
+          { name: "Hollander White Chocolate syrup", amount: "1.5 pumps" }, { name: "Espresso", amount: "4 shots" }, { name: "Milk", amount: "230mL (200mL for drinks with a topping)"}, {name: "Ice", amount: "Fill with ice"}, ,
              { name: "Peppermint Topping", amount: "2 pumps Peppermint + VANILLA CLOUD" },
           {name: "Peppermint Dust", amount: "Small Sprinkle" }
         ]
@@ -103,16 +108,74 @@ const recipes = [
     },
     preparation: {
       Hot: [
-        "Pump syrup into the cup", "Pull espresso shots and empty over the syrup into the cup", "Stir to incorporate the white chocolate", "Steam milk, wipe the steam wand well, and purge wand", "Circle the milk pitcher then pour into the cup leaving 1/4 inch space from the top", "Whip together with frother the peppermint topping then scoop onto drink", "Sprinkle with peppermint dust"
+        "Pump syrups into the cup", "Pull espresso shots and empty over the syrup into the cup", "Stir to incorporate the white chocolate", "Steam milk, wipe the steam wand well, and purge wand", "Circle the milk pitcher then pour into the cup leaving 1/4 inch space from the top", "Sprinkle with peppermint dust"
       ],
       Iced: [
-        "Pump syrup into the cup", "Pull espresso shots and empty over the syrup", "Stir to incorporate the white chocolate", "Pour in the milk and stir again", "Fill with ice", "Whip together with frother the peppermint topping then scoop onto drink", "Sprinkle with peppermint dust"
+        "Pump syrupS into the cup", "Pull espresso shots and empty over the syrup", "Stir to incorporate the white chocolate", "Pour in the milk and stir again", "Fill with ice", "Whip together with frother the peppermint topping then scoop onto drink", "Sprinkle with peppermint dust"
       ]    
     },
     note: "For iced drinks, use the lower milk volume if the drink has a topping to avoid overflow."
 
   },
 
+
+  // PEPPERMINT MOCHA LATTE
+  {
+    id: "peppermint-mocha-latte", name: "Peppermint Mocha Latte", category: "Espresso Lattes", icon: "🍫",
+    description: "Espresso and white chocolate and peppermint.", temperatures: ["Hot", "Iced"],
+    image: "images/peppermint.png", prepTime: "2–3 min", method: "Espresso / hot or iced",
+   sizes: {
+      "12oz": {
+        Hot: [
+          { name: "Hollander Chocolate syrup", amount: "1 pump" },
+          {name: "Peppermint Syrup", amount: "2 pumps"},
+          { name: "Espresso", amount: "2 shots" },
+          { name: "Whole milk", amount: "8-9oz" },
+          {name: "Peppermint Dust", amount: "Small Sprinkle" }
+        ],
+        Iced: [
+          {name: "Peppermint Syrup", amount: "2 pumps"},
+          { name: "Hollander Chocolate syrup", amount: "1 pump" }, 
+          { name: "Espresso", amount: "2 shots" }, { name: "Milk", amount: "120mL"},  {name: "Ice", amount: "Fill with ice"},    { name: "Peppermint Topping", amount: "1 pump Peppermint + CLOUD BASE" },
+          {name: "Peppermint Dust", amount: "Small Sprinkle" }
+      ]
+    },
+      "16oz": {
+        Hot: [
+          { name: "Hollander Chocolate syrup", amount: "1 pump" },
+          {name: "Peppermint Syrup", amount: "3 pumps"},
+          { name: "Espresso", amount: "2 shots" },
+          { name: "Whole milk", amount: "10oz" },
+          {name: "Peppermint Dust", amount: "Small Sprinkle" }
+        ],
+        Iced:[
+          {name: "Peppermint Syrup", amount: "2 pumps"},
+          { name: "Hollander Chocolate syrup", amount: "1 pump" }, 
+          { name: "Espresso", amount: "2 shots" }, { name: "Milk", amount: "170mL" },  {name: "Ice", amount: "Fill with ice"},
+             { name: "Peppermint Topping", amount: "2 pumps Peppermint + CLOUD BASE" },
+          {name: "Peppermint Dust", amount: "Small Sprinkle" }
+        ]
+      },
+      "20oz": {
+        Iced: [
+          {name: "Peppermint Syrup", amount: "3 pumps"},
+          { name: "Hollander Chocolate syrup", amount: "1.5 pumps" }, { name: "Espresso", amount: "4 shots" }, { name: "Milk", amount: "230mL (200mL for drinks with a topping)"}, {name: "Ice", amount: "Fill with ice"}, ,
+             { name: "Peppermint Topping", amount: "2 pumps Peppermint + VANILLA CLOUD" },
+          {name: "Peppermint Dust", amount: "Small Sprinkle" }
+        ]
+      }
+    },
+    preparation: {
+      Hot: [
+        "Pump syrups into the cup", "Pull espresso shots and empty over the syrup into the cup", "Stir to incorporate the white chocolate", "Steam milk, wipe the steam wand well, and purge wand", "Circle the milk pitcher then pour into the cup leaving 1/4 inch space from the top", "Sprinkle with peppermint dust"
+      ],
+      Iced: [
+        "Pump syrupS into the cup", "Pull espresso shots and empty over the syrup", "Stir to incorporate the white chocolate", "Pour in the milk and stir again", "Fill with ice", "Whip together with frother the peppermint topping then scoop onto drink", "Sprinkle with peppermint dust"
+      ]    
+    },
+    note: "For iced drinks, use the lower milk volume if the drink has a topping to avoid overflow."
+
+  },
 
  
 /* MATCHA DRINKS */
@@ -1553,7 +1616,7 @@ function renderRecipePanel() {
     if (sweetness === "Less sweet") {
       // Reduce syrup or sauce by half when the drink uses one.
       const sweetenerIndex = ingredients.findIndex(item =>
-        /syrup|sweetener|sauce/i.test(item.name)
+        /syrup|sweetener|sauce|puree/i.test(item.name)
       );
 
       if (sweetenerIndex >= 0) {
