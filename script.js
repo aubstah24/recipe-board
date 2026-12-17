@@ -379,18 +379,14 @@ const recipes = [
    // MATCHA EINSPANNER
   {    id: "matcha-einspanner", name: "Matcha Einspänner", category: "Matcha", icon: "抹",
     description: "matcha latte with einspanner topping", temperatures: ["Hot", "Iced"],
-    image: "images/matcha-eins.png", prepTime: "2–3 min", method: "Espresso / hot or iced",
+    image: "images/matcha-eins.png", prepTime: "2–3 min", method: "Espresso / Iced",
    sizes: {
       "12oz": {
-        Hot: [
-          {name: "Simple Syrup", amount: "1 pump"}, { name: "Matcha Powder", amount: "3.5g" }, {name: "Hot Kettle Water", amount: "50mL"}, { name: "Milk", amount: "8oz" }, {name: "Vanilla Cloud", amount: "WHIP until thick"}
-        ],
-       "Iced": [ { name: "Milk", amount: "120mL" }, {name: "Cond Mix", amount: "10mL"},{ name: "Ice", amount: "3/4 full" }, {name: "Vanilla Cloud", amount: "WHIP until thick"}, { name: "Batch Matcha", amount: "50mL" }, {name: "Simple Syrup", amount: "1 pump"}]
+
+       "Iced": [ { name: "Milk", amount: "120mL" }, {name: "Cond Mix", amount: "10mL"}, { name: "Ice", amount: "3/4 full" }, {name: "Vanilla Cloud", amount: "WHIP until thick"}, { name: "Batch Matcha", amount: "50mL" }, {name: "Simple Syrup", amount: "1 pump"}]
     },
       "16oz": {
-        Hot: [
-         {name: "Simple Syrup", amount: "1 pump"}, { name: "Matcha Powder", amount: "4.7g" }, {name: "Hot Kettle Water", amount: "70mL"}, { name: "Milk", amount: "9oz" }, {name: "Vanilla Cloud", amount: "WHIP until thick"}
-        ],
+ 
         Iced:[
 { name: "Milk", amount: "150mL" }, {name: "Cond Mix", amount: "10mL"},{ name: "Ice", amount: "3/4 full" }, {name: "Vanilla Cloud", amount: "WHIP until thick"}, { name: "Batch Matcha", amount: "70mL" }, {name: "Simple Syrup", amount: "1 pump"}        ]
       },
@@ -400,11 +396,9 @@ const recipes = [
       }
     },
     preparation: {
-      Hot: [
-        "Pump syrup into the cup", "Whisk matcha with hot water until smooth then pour over the syrup in the cup", "Steam milk, wipe the steam wand well, and purge wand", "Circle the milk pitcher then pour into the cup leaving 1/4 inch space from the top"
-      ],
+
       Iced: [
-        "Pour in the milk", "Fill with ice", "Squeeze batch matcha over the ice for layered effect"
+        "Pour in the milk and condensed mix then stir well", "Fill with ice", "Top with HAND WHIPPED vanilla cloud", "Mix batch matcha and simple syrup in a CLEAN milk pitcher", "Pour matcha mixture over the whipped cloud"
       ]    
     },
     note: "For iced drinks, use the lower milk volume if the drink has a topping to avoid overflow."
@@ -415,18 +409,14 @@ const recipes = [
   {
     id: "hojicha-einspanner", name: "Hojicha Einspänner", category: "Matcha", icon: "抹",
     description: "A smooth hojicha latte with your choice of milk.", temperatures: ["Hot", "Iced"],
-    image: "images/jpg", prepTime: "2–3 min", method: "Layered / Hot or Iced",
+    image: "images/jpg", prepTime: "2–3 min", method: "Layered / Iced",
     sizes: {
       "12oz": {
-        Hot: [
-          {name: "Simple Syrup", amount: "2 pumps"}, { name: "Hojicha Powder", amount: "3g" }, {name: "Hot Kettle Water (175ºF)", amount: "50mL"}, { name: "Milk", amount: "8oz" }, {name: "Vanilla Cloud", amount: "WHIP until thick"}
-        ],
+    
        "Iced": [{ name: "Milk", amount: "120mL" }, {name: "Cond Mix", amount: "10mL"}, { name: "Ice", amount: "3/4 full" }, {name: "Vanilla Cloud", amount: "WHIP until thick"}, {name: "Simple Syrup", amount: "1 pump"}, { name: "Hojicha Powder", amount: "3g" }, {name: "Hot Kettle Water (175ºF)", amount: "50mL"}]
     },
       "16oz": {
-        Hot: [
-        { name: "Hojicha Powder", amount: "4g" }, {name: "Hot Kettle Water (175ºF)", amount: "70mL"}, {name: "Simple Syrup", amount: "2 pumps"}, { name: "Milk", amount: "9oz" }, {name: "Vanilla Cloud", amount: "WHIP until thick"}
-        ],
+   
         Iced:[
           { name: "Milk", amount: "150mL" }, {name: "Cond Mix", amount: "10mL"}, { name: "Ice", amount: "3/4 full" }, {name: "Vanilla Cloud", amount: "WHIP until thick"}, {name: "Simple Syrup", amount: "1 pump"}, { name: "Hojicha Powder", amount: "4g" }, {name: "Hot Kettle Water (175ºF)", amount: "70mL"}
         ]
@@ -438,11 +428,9 @@ const recipes = [
       }
     },
     preparation: {
-      Hot: [
-        "Pump syrup into the cup if requested", "Whisk hojicha with hot water until smooth then pour over the syrup in the cup", "Steam milk, wipe the steam wand well, and purge wand", "Circle the milk pitcher then pour into the cup leaving 1/4 inch space from the top"
-      ],
+
       Iced: [
-        "Pour in the milk",  "Whisk hojicha with hot water until smooth then add in the simple syrup", "Fill cup with ice", "Pour hojicha over the ice for layered effect"
+       "Pour in the milk and condensed mix then stir well", "Fill with ice", "Top with HAND WHIPPED vanilla cloud", "Mix batch matcha and simple syrup in a CLEAN milk pitcher", "Pour matcha mixture over the whipped cloud"
       ]    
     },
     note: "You can mix the drink for online orders so it is ready at pickup time. For iced drinks, reduce milk volume by 20mL if the drink has a topping to avoid overflow."
