@@ -401,7 +401,7 @@ const recipes = [
         "Pour in the milk and condensed mix then stir well", "Fill with ice", "Top with HAND WHIPPED vanilla cloud", "Mix batch matcha and simple syrup in a CLEAN milk pitcher", "Pour matcha mixture over the whipped cloud"
       ]    
     },
-    note: "For iced drinks, use the lower milk volume if the drink has a topping to avoid overflow."
+    note: "Mix together the matcha in a pitcher and set aside for online orders"
 
   },
 
@@ -433,7 +433,7 @@ const recipes = [
        "Pour in the milk and condensed mix then stir well", "Fill with ice", "Top with HAND WHIPPED vanilla cloud", "Mix batch matcha and simple syrup in a CLEAN milk pitcher", "Pour matcha mixture over the whipped cloud"
       ]    
     },
-    note: "You can mix the drink for online orders so it is ready at pickup time. For iced drinks, reduce milk volume by 20mL if the drink has a topping to avoid overflow."
+    note: "You can mix the drink for online orders so it is ready at pickup time." 
   },
 
 
