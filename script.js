@@ -62,7 +62,7 @@ const recipes = [
 
   // PEPPERMINT WHITE MOCHA LATTE
   {
-    id: "peppermint-white-mocha-latte", name: "Peppermint White Mocha Latte", category: "Espresso Lattes", icon: "🍫",
+    id: "peppermint-white-mocha-latte", name: "Peppermint White Mocha Latte", category: "Monthly Specials", icon: "🍫",
     description: "Espresso and white chocolate and peppermint.", temperatures: ["Hot", "Iced"],
     image: "images/peppermint.png", prepTime: "2–3 min", method: "Espresso / hot or iced",
    sizes: {
@@ -121,7 +121,7 @@ const recipes = [
 
   // PEPPERMINT MOCHA LATTE
   {
-    id: "peppermint-mocha-latte", name: "Peppermint Mocha Latte", category: "Espresso Lattes", icon: "🍫",
+    id: "peppermint-mocha-latte", name: "Peppermint Mocha Latte", category: "Monthly Specials", icon: "🍫",
     description: "Espresso and white chocolate and peppermint.", temperatures: ["Hot", "Iced"],
     image: "images/peppermint.png", prepTime: "2–3 min", method: "Espresso / hot or iced",
    sizes: {
